@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5f03a5a711360a4b891aea3241958bd, type: 3}
+  m_Name: EnemyDeath
+  m_EditorClassIdentifier: Assembly-CSharp::SoundSO
+  _clip: {fileID: 8300000, guid: 7aea1a089c5c27d4690a757284e2f4c3, type: 3}
+  _volume: 0.8
+  _pitch: 1
+  _pitchVariation: 0.05
+  _spatialBlend: 1
+  _minDistance: 5
+  _maxDistance: 60
